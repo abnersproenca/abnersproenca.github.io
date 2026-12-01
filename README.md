@@ -1,26 +1,34 @@
-# Portfólio | Abner Proença
+# Abner Proença | Portfólio
 
-Site estático responsivo em HTML, CSS e JavaScript puro, sem dependências externas.
+Portfólio profissional e acadêmico que reúne minha trajetória na administração, minha formação em Comércio Exterior e meus estudos em Ciência da Computação, com foco na integração entre gestão e tecnologia.
 
-## Executar
-Abra `index.html` no navegador ou use a extensão Live Server no VS Code.
+**[Acesse o portfólio online](https://abnersproenca.github.io/)**
 
-## Arquivos
-- `index.html`: conteúdo, currículo, projetos e links.
-- `style.css`: aparência, responsividade, temas e versão de impressão.
-- `script.js`: menu, filtro de projetos, tema e impressão.
-- `assets/favicon.svg`: ícone do site.
-- `assets/monogram.svg`: monograma caligráfico em vetor.
+## Sobre o projeto
 
-## Publicar no GitHub Pages
-1. Crie um repositório público chamado `abnersproenca.github.io`.
-2. Envie o conteúdo desta pasta para a raiz do repositório.
-3. Em Settings > Pages, selecione Deploy from a branch, main, / (root), Save.
-4. Após a publicação, acesse https://abnersproenca.github.io/.
+O site apresenta minha experiência profissional, formação acadêmica, competências e projetos nas áreas de desenvolvimento web e gestão administrativa.
 
-## Atualizações
-- Morar Plus: substituir o link geral do GitHub pelo link do repositório quando publicado.
-- Pet Stop: confirmar se a aplicação Base44 continua pública.
-- Os desenhos dos projetos são conceituais; podem ser trocados por capturas reais.
-- Confira as informações do LinkedIn (consulta direta bloqueada) antes de publicar.
-- O telefone e e-mail fornecidos pelo titular são exibidos nos contatos e na versão de impressão. Não há dados de terceiros.
+## Tecnologias
+
+- HTML5 — estrutura e conteúdo
+- CSS3 — identidade visual e design responsivo
+- JavaScript — interatividade e navegação
+- GitHub Pages — hospedagem
+
+## Funcionalidades
+
+- Layout adaptado a computadores e dispositivos móveis
+- Alternância entre temas claro e escuro
+- Filtros de projetos por categoria
+- Currículo em formato adequado para impressão
+- Integração com redes profissionais e canais de contato
+
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/abner-proen%C3%A7a-806696293/)
+- [GitHub](https://github.com/abnersproenca)
+- [E-mail](mailto:abnersproenca@gmail.com)
+
+---
+
+Desenvolvido por **Abner dos Santos Proença**.
